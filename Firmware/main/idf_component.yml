@@ -1,0 +1,4 @@
+dependencies:
+  espressif/esp_audio_codec: ^2.6.2
+  espressif/esp_codec_dev: ^1.6.2
+  espressif/esp_player_service: ^0.5.2~1
