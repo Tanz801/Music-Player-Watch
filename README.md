@@ -8,8 +8,8 @@ ST7689 Colored display
 QCC5181 Bluetooth module
 
 ## PCB
-![PCB Schematics](assets\PCB_schematics.png)
-![PCB Layout](assets\PCB_layout.png)
+![PCB Schematics](assets/PCB_schematics.png)
+![PCB Layout](assets/PCB_layout.png)
 
 ## Flashing firmwware
 The firmware can be flashed by downloading the firmware folder, opening as an esp-idf project, and flashing. However if you don't have the esp-idf framework installed or don't know how to use it, you can use python to flash the precompiled binaries through esptool
