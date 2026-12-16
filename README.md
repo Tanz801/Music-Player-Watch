@@ -1,4 +1,4 @@
-A watch with offline music streaming capabilities both wired and wireless through Bluetooth. Support most modern mainstream Bluetooth codecs. Uses a TFT screen controlled by buttons and a rotary encoder. This was made for week 4 of Hack Club's Half Life event.
+A watch pcb with offline music streaming capabilities both wired and wireless through Bluetooth. Support most modern mainstream Bluetooth codecs. Uses a TFT screen controlled by buttons and a rotary encoder. This was made for week 4 of Hack Club's Half Life event.
 
 
 ## Features
