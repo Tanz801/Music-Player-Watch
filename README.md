@@ -15,7 +15,7 @@ QCC5181 Bluetooth module
 The firmware can be flashed by downloading the firmware folder, opening as an esp-idf project, and flashing. However if you don't have the esp-idf framework installed or don't know how to use it, you can use python to flash the precompiled binaries through esptool
 
 1. Install esptool``` pip install esptool ```
-2. navigate to TA-TA-Firmware
+2. navigate to Firmware
 3. run the following command
 ```python -m esptool --port PORT --baud 460800 write_flash @build/flashing_args```
 replace PORT with the COM number of the esp if you're on windows, or the port on mac or linux.
